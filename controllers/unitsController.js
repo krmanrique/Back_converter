@@ -1,6 +1,6 @@
 const { converterUnits } = require('../converter/converterUnits.js')
 
-function unitsController(res, req) {
+function unitsController(req, res) {
   const { value, from, to } = req.body;
 
   const result = converterUnits(value, from, to);
